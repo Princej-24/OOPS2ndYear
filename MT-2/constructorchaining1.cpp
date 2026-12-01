@@ -1,4 +1,6 @@
-// Constructor chaining using a delegating constructor
+// we can chain constructor in two ways 
+// first one is here
+// 1. Constructor chaining using a delegating constructor
 // In C++, one constructor can call another constructor of the same class using a member initializer list
 #include <iostream>
 using namespace std;
